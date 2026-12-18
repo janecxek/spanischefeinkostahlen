@@ -1,0 +1,8 @@
+# Netlify: build from the repository, publish dist/.
+# Security and cache headers (_headers) and the ?lang=en redirect (_redirects) are written by the build.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"

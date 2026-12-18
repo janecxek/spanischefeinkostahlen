@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+{{head}}
+<script>{{boot_script}}</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">{{skip}}</a>
+
+{{strip_block}}
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="{{@brand_aria}}" data-i18n-attr="aria-label:brand_aria"><img src="/img/stier-logo.png" alt="" width="134" height="110"></a>
+    <nav class="nav-links" aria-label="{{@nav_aria}}" data-i18n-attr="aria-label:nav_aria">
+      <a href="#karte" data-i18n="nav_karte">{{nav_karte}}</a>
+      <a href="#programm" data-i18n="nav_programm">{{nav_programm}}</a>
+      <a href="#feiern" data-i18n="nav_feiern">{{nav_feiern}}</a>
+      <a href="#besuch" data-i18n="nav_besuch">{{nav_besuch}}</a>
+    </nav>
+    <div class="lang" role="group" aria-label="{{@lang_aria}}" data-i18n-attr="aria-label:lang_aria">
+      {{lang_links_short}}
+    </div>
+    <a class="nav-cta" href="{{tel}}" data-i18n="cta">{{cta}}</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="{{@menu_open}}" data-i18n-attr="aria-label:menu_open"><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ============ MOBILE MENU ============ -->
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu-in" data-lenis-prevent>
+    <nav class="menu-links" aria-label="{{@menu_aria}}" data-i18n-attr="aria-label:menu_aria">
+      <a href="#karte"><span data-i18n="nav_karte">{{nav_karte}}</span></a>
+      <a href="#programm"><span data-i18n="nav_programm">{{nav_programm}}</span></a>
+      <a href="#feiern"><span data-i18n="nav_feiern">{{nav_feiern}}</span></a>
+      <a href="#haus"><span data-i18n="nav_haus">{{nav_haus}}</span></a>
+      <a href="#besuch"><span data-i18n="nav_besuch">{{nav_besuch}}</span></a>
+    </nav>
+    <div class="menu-bottom">
+      <div class="lang" role="group" aria-label="{{@lang_aria}}" data-i18n-attr="aria-label:lang_aria">
+        {{lang_links_long}}
+      </div>
+      <div class="menu-ctas">
+        <a class="btn" href="{{tel}}" data-i18n="call">{{call}}</a>
+        <a class="btn btn-line" href="{{route_url}}" target="_blank" rel="noopener" data-i18n="route">{{route}}</a>
+      </div>
+      <p class="menu-meta"><span class="open-badge" data-open-badge><i></i><span></span></span><span>{{street}} · {{zip}} {{city}} · {{phone}}</span></p>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="lit hero-media" data-lights="hero-wide" data-lights-m="hero" data-m="(max-width: 760px) and (orientation: portrait)">
+    <div class="lit-in hero-zoom">
+      <picture>
+        <source media="(max-width: 760px) and (orientation: portrait)" srcset="{{srcset:hero}}" sizes="(max-aspect-ratio: 9/16) 57vh, 100vw">
+        <img src="/img/hero-wide.webp" srcset="{{srcset:hero-wide}}" sizes="(max-aspect-ratio: 16/9) 178vh, 100vw" alt="{{@alt_hero}}" data-i18n-attr="alt:alt_hero" width="2400" height="1351" fetchpriority="high">
+      </picture>
+    </div>
+  </div>
+  <div class="shade" aria-hidden="true"></div>
+  <p class="hero-status"><span class="open-badge" data-open-badge><i></i><span></span></span></p>
+  <div class="hero-bottom">
+    <div class="hero-row">
+      <p class="hero-line" data-i18n="hero_line">{{hero_line}}</p>
+      <div class="hero-cta">
+        <a class="btn" href="{{tel}}"><span data-i18n="cta">{{cta}}</span><i class="arr" aria-hidden="true">→</i></a>
+        <p class="friction"><span data-i18n="friction">{{friction}}</span> <a href="{{tel}}">{{phone}}</a></p>
+      </div>
+    </div>
+    <h1 class="wordmark" aria-label="Spanische Feinkost"><span class="wm-w">Spanische</span> <span class="wm-w">Feinkost</span></h1>
+  </div>
+</section>
+
+<!-- ============ DAS HAUS (Noche) ============ -->
+<section class="haus" id="haus" aria-labelledby="haus-t">
+  <div class="wrap haus-grid">
+    <figure class="haus-fig">
+      <div class="lit haus-media" data-lights="stier-wide" data-lights-m="stier" data-m="(max-width: 760px)">
+        <div class="lit-in" data-par="0.05">
+          <picture>
+            <source media="(max-width: 760px)" srcset="{{srcset:stier}}" sizes="100vw">
+            <img src="/img/stier-wide.webp" srcset="{{srcset:stier-wide}}" sizes="(max-width: 960px) 100vw, (min-width: 1440px) 940px, 66vw" alt="{{@alt_stier}}" data-i18n-attr="alt:alt_stier" width="2400" height="1351" loading="lazy">
+          </picture>
+        </div>
+      </div>
+      <figcaption class="cap" data-i18n="cap_stier">{{cap_stier}}</figcaption>
+    </figure>
+    <div class="haus-text">
+      <h2 class="h2 rv" id="haus-t" data-i18n="haus_t">{{haus_t}}</h2>
+      <p data-i18n="haus_p1">{{haus_p1}}</p>
+      <p data-i18n="haus_p2">{{haus_p2}}</p>
+    </div>
+  </div>
+  <div class="lit tisch-media" data-lights="tapas-wide" data-lights-m="tapas" data-m="(max-width: 760px)">
+    <div class="lit-in" data-par="0.07">
+      <picture>
+        <source media="(max-width: 760px)" srcset="{{srcset:tapas}}" sizes="100vw">
+        <img src="/img/tapas-wide.webp" srcset="{{srcset:tapas-wide}}" sizes="(max-aspect-ratio: 174/100) 174vh, 100vw" alt="{{@alt_tapas}}" data-i18n-attr="alt:alt_tapas" width="2400" height="1351" loading="lazy">
+      </picture>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DIE KARTE (Papel) ============ -->
+<section class="karte paper" id="karte" aria-labelledby="karte-t">
+  <div class="azulejo" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="karte-head">
+      <span class="sketch sk-jamon" aria-hidden="true"></span>
+      <h2 class="h2 rv" id="karte-t" data-i18n="karte_t">{{karte_t}}</h2>
+      <p class="karte-note" data-i18n="menu_note">{{menu_note}}</p>
+    </div>
+
+    <div class="slices" role="tablist" aria-label="{{@tabs_aria}}" data-i18n-attr="aria-label:tabs_aria">
+{{menu_slices}}
+    </div>
+
+    <div class="menus">
+{{menu_panels}}
+    </div>
+  </div>
+  <span class="sketch sk-cazuela" aria-hidden="true"></span>
+  <div class="azulejo azulejo-b" aria-hidden="true"></div>
+</section>
+
+<!-- ============ SPIELREGELN (Terracota) ============ -->
+<section class="rules" aria-labelledby="rules-t">
+  <span class="sketch sk-bull" aria-hidden="true"></span>
+  <div class="wrap">
+    <h2 class="rules-t" id="rules-t" data-i18n="rules_t">{{rules_t}}</h2>
+    <ol class="rules-list">
+      <li class="rv" data-i18n="r1">{{r1}}</li>
+      <li class="rv" data-i18n="r2">{{r2}}</li>
+      <li class="rv" lang="es">Una más y nos vamos.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ JEDE WOCHE (Vino) ============ -->
+<section class="woche" id="programm" aria-labelledby="woche-t">
+  <span class="sketch sk-olive" aria-hidden="true"></span>
+  <span class="sketch sk-wine" aria-hidden="true"></span>
+  <span class="sketch sk-padron" aria-hidden="true"></span>
+  <span class="sketch sk-garlic" aria-hidden="true"></span>
+  <div class="wrap woche-grid">
+    <h2 class="h2 woche-title rv" id="woche-t" data-i18n="woche_t">{{woche_t}}</h2>
+    <article class="wk wk-1">
+      <div class="wk-img"><img src="/img/gambas2.webp" srcset="{{srcset:gambas2}}" sizes="{{sizes_wk}}" alt="{{@alt_gambas2}}" data-i18n-attr="alt:alt_gambas2" loading="lazy" width="1200" height="2133"></div>
+      <p class="wk-day" data-i18n="wk1_d">{{wk1_d}}</p>
+      <h3 class="h3" data-i18n="wk1_t">{{wk1_t}}</h3>
+      <p class="wk-txt"><span data-i18n="wk1_p">{{wk1_p}}</span> <b class="price" data-price="{{wk1_price_raw}}">{{wk1_price}}</b></p>
+    </article>
+    <article class="wk wk-2">
+      <div class="wk-img"><img src="/img/brett.webp" srcset="{{srcset:brett}}" sizes="{{sizes_wk}}" alt="{{@alt_brett}}" data-i18n-attr="alt:alt_brett" loading="lazy" width="1080" height="1921"></div>
+      <p class="wk-day" data-i18n="wk2_d">{{wk2_d}}</p>
+      <h3 class="h3" data-i18n="wk2_t">{{wk2_t}}</h3>
+      <p class="wk-txt"><span data-i18n="wk2_p">{{wk2_p}}</span> <b class="price" data-price="{{wk2_price_raw}}">{{wk2_price}}</b>. <a class="ulink" href="#karte" data-slice="{{lunch_slice}}" data-i18n="wk2_link">{{wk2_link}}</a></p>
+    </article>
+    <article class="wk wk-3">
+      <div class="wk-img lit" data-lights="kerzen"><div class="lit-in"><img src="/img/kerzen.webp" srcset="{{srcset:kerzen}}" sizes="{{sizes_wk}}" alt="{{@alt_kerzen}}" data-i18n-attr="alt:alt_kerzen" loading="lazy" width="1200" height="2133"></div></div>
+      <p class="wk-day" data-i18n="wk3_d">{{wk3_d}}</p>
+      <h3 class="h3" data-i18n="wk3_t">{{wk3_t}}</h3>
+    </article>
+    <div class="woche-cta">
+      <a class="btn" href="{{tel}}"><span data-i18n="cta">{{cta}}</span><i class="arr" aria-hidden="true">→</i></a>
+      <a class="ulink" href="{{@wa_table_href}}" target="_blank" rel="noopener" data-i18n="wa_table" data-i18n-attr="href:wa_table_href">{{wa_table}}</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEIERN (Noche, string lights) ============ -->
+<section class="feiern" id="feiern" aria-labelledby="feiern-t">
+  <div class="festoon" aria-hidden="true"></div>
+  <div class="wrap feiern-grid">
+    <div class="prints">
+      <figure class="print print-a"><img src="/img/hof.webp" srcset="{{srcset:hof}}" sizes="(max-width: 960px) 70vw, 34vw" alt="{{@alt_hof}}" data-i18n-attr="alt:alt_hof" loading="lazy" width="1200" height="2133"></figure>
+      <figure class="print print-b"><img src="/img/terrasse.webp" srcset="{{srcset:terrasse}}" sizes="(max-width: 960px) 54vw, 28vw" alt="{{@alt_terrasse}}" data-i18n-attr="alt:alt_terrasse" loading="lazy" width="1200" height="2133"></figure>
+    </div>
+    <div class="feiern-text">
+      <h2 class="h2 rv" id="feiern-t" data-i18n="feiern_t">{{feiern_t}}</h2>
+      <ul class="occ">
+        <li data-i18n="o1">{{o1}}</li>
+        <li data-i18n="o2">{{o2}}</li>
+        <li data-i18n="o3">{{o3}}</li>
+        <li data-i18n="o4">{{o4}}</li>
+      </ul>
+      <p class="feiern-note" data-i18n="feiern_note">{{feiern_note}}</p>
+      <div class="cta-pair">
+        <a class="btn" href="{{@wa_party_href}}" target="_blank" rel="noopener" data-i18n-attr="href:wa_party_href"><span data-i18n="feiern_cta">{{feiern_cta}}</span><i class="arr" aria-hidden="true">→</i></a>
+        <a class="ulink" href="{{tel}}" data-i18n="call_arrow">{{call_arrow}}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GÄSTE (Papel, guest book) ============ -->
+<section class="gaeste paper" aria-labelledby="gaeste-t">
+  <span class="sketch sk-fan" aria-hidden="true"></span>
+  <div class="wrap gb">
+    <h2 class="gb-proof" id="gaeste-t"><span data-i18n="proof">{{proof}}</span> <a href="{{reviews_url}}" target="_blank" rel="noopener" data-i18n="proof_link">{{proof_link}}</a></h2>
+    <figure class="gb-entry gb-1">
+      <blockquote data-i18n="q1">{{q1}}</blockquote>
+      <figcaption>Andreas N.</figcaption>
+    </figure>
+    <figure class="gb-entry gb-2">
+      <blockquote data-i18n="q2">{{q2}}</blockquote>
+      <figcaption>Theresa A.</figcaption>
+    </figure>
+    <figure class="gb-entry gb-3">
+      <blockquote data-i18n="q3">{{q3}}</blockquote>
+      <figcaption data-i18n="q3_src">{{q3_src}}</figcaption>
+    </figure>
+  </div>
+</section>
+
+{{season_block}}
+<!-- ============ BESUCH (Papel) ============ -->
+<section class="besuch paper" id="besuch" aria-labelledby="besuch-t">
+  <div class="wrap besuch-grid">
+    <div class="besuch-main">
+      <h2 class="h2 rv" id="besuch-t" data-i18n="besuch_t">{{besuch_t}}</h2>
+      <table class="hours" data-hours>{{hours_rows}}</table>
+      <p class="hours-note" data-i18n="hours_note">{{hours_note}}</p>
+      <dl class="facts">
+        <div><dt data-i18n="addr_l">{{addr_l}}</dt><dd>{{street}}, {{zip}} {{city}}</dd></div>
+        <div><dt data-i18n="res_l">{{res_l}}</dt><dd><a href="{{tel}}">{{phone}}</a> · <a href="{{mobile_tel}}">{{mobile}}</a> <span class="muted" data-i18n="mobile_l">{{mobile_l}}</span></dd></div>
+      </dl>
+      <a class="btn" href="{{route_url}}" target="_blank" rel="noopener"><span data-i18n="route_btn">{{route_btn}}</span><i class="arr" aria-hidden="true">→</i></a>
+      <span class="sketch sk-house" aria-hidden="true"></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINALE (Noche) ============ -->
+<section class="finale" id="heute" aria-labelledby="finale-t">
+  <div class="lit finale-media" data-lights="kerzen-wide" data-lights-m="kerzen" data-m="(max-width: 760px) and (orientation: portrait)">
+    <div class="lit-in" data-par="0.06">
+      <picture>
+        <source media="(max-width: 760px) and (orientation: portrait)" srcset="{{srcset:kerzen}}" sizes="(max-aspect-ratio: 63/100) 63vh, 100vw">
+        <img src="/img/kerzen-wide.webp" srcset="{{srcset:kerzen-wide}}" sizes="(max-aspect-ratio: 2/1) 199vh, 100vw" alt="{{@alt_kerzen_w}}" data-i18n-attr="alt:alt_kerzen_w" width="2400" height="1351" loading="lazy">
+      </picture>
+    </div>
+  </div>
+  <div class="shade" aria-hidden="true"></div>
+  <div class="finale-content wrap">
+    <h2 class="finale-h rv" id="finale-t" data-i18n="finale_t">{{finale_t}}</h2>
+    <div class="finale-row">
+      <a class="btn" href="{{tel}}"><span data-i18n="cta">{{cta}}</span><i class="arr" aria-hidden="true">→</i></a>
+      <a class="finale-tel" href="{{tel}}">{{phone}}</a>
+      <span class="open-badge" data-open-badge><i></i><span></span></span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+{{footer}}
+
+<!-- Mobile bottom bar -->
+<div class="mbar" aria-hidden="true">
+  <a href="{{tel}}" tabindex="-1" data-i18n="bar_res">{{bar_res}}</a>
+  <a href="{{route_url}}" target="_blank" rel="noopener" tabindex="-1" data-i18n="route">{{route}}</a>
+</div>
+
+<script type="application/json" id="sf-data">{{runtime_data}}</script>
+<script src="{{asset:js/lenis.min.js}}" defer></script>
+<script src="{{asset:js/main.js}}" defer></script>
+</body>
+</html>

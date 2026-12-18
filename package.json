@@ -1,0 +1,13 @@
+{
+  "name": "spanische-feinkost-ahlen",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website Spanische Feinkost · Selección Gourmet, Freiheit 2, 59227 Ahlen – static site, DE (/) and EN (/en/)",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node build.mjs && python3 -m http.server 8000 --directory dist",
+    "test": "node build.mjs && node tests/site.test.cjs"
+  }
+}

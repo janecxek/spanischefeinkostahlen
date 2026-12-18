@@ -1,0 +1,528 @@
+{
+  "_hinweis": "Inhalte der Website. Nach jeder Änderung baut Netlify/Vercel die Seite neu (oder lokal: npm run build). Texte mit \"de\"/\"en\" erscheinen auf / bzw. /en/. Preise sind Zahlen mit Punkt (12.9 = 12,90 €). Hinweise in [eckigen Klammern] sind bewusst sichtbar, bis der Inhaber die Angaben bestätigt hat. Anleitung: README.md, Abschnitt »Inhalte pflegen«.",
+  "site": {
+    "_hinweis": "url: endgültige Domain ohne Schrägstrich am Ende, z. B. https://www.ihre-domain.de. Leer lassen = Netlify/Vercel-Adresse wird automatisch verwendet.",
+    "url": ""
+  },
+  "business": {
+    "name": "Spanische Feinkost",
+    "tagline": "Selección Gourmet",
+    "street": "Freiheit 2",
+    "zip": "59227",
+    "city": "Ahlen",
+    "country": "DE",
+    "phone": "02382 7729007",
+    "phoneIntl": "+49 2382 7729007",
+    "mobile": "0157 57265348",
+    "mobileIntl": "+49 157 57265348",
+    "whatsapp": "+49 157 57265348",
+    "instagram": "https://www.instagram.com/spanischefeinkostahlen/",
+    "mapsQuery": "Spanische Feinkost Freiheit 2 59227 Ahlen",
+    "reviewsQuery": "Spanische Feinkost Freiheit 2 Ahlen"
+  },
+  "whatsappMessages": {
+    "table": {
+      "de": "Hallo, wir möchten gern einen Tisch reservieren.\nDatum: \nUhrzeit: \nPersonen: \nVielen Dank!",
+      "en": "Hello, we would like to book a table.\nDate: \nTime: \nPeople: \nThank you!"
+    },
+    "party": {
+      "de": "Hallo, wir möchten gern eine Feier bei Ihnen anfragen.\nDatum: \nAnzahl der Gäste: \nAnlass: \nVielen Dank!",
+      "en": "Hello, we would like to enquire about a celebration at your restaurant.\nDate: \nNumber of guests: \nOccasion: \nThank you!"
+    }
+  },
+  "hours": {
+    "_hinweis": "confirmed: erst auf true setzen, wenn der Inhaber die Zeiten bestätigt hat (dann gehen sie auch an Google, als strukturierte Daten). Zeiten als \"HH:MM-HH:MM\"; ein Ende nach Mitternacht (\"17:00-01:00\") zählt zum Vortag. Leere Liste = Ruhetag. special: Feiertage/Ausnahmen, Datum als \"MM-TT\" (jedes Jahr) oder \"JJJJ-MM-TT\"; Einträge mit label erscheinen zusätzlich im Silvester-/Feiertagsblock.",
+    "confirmed": false,
+    "note": {
+      "de": "Öffnungszeiten laut Google. Am Wochenende am besten vorher reservieren.",
+      "en": "Opening hours according to Google. At the weekend it is best to book ahead."
+    },
+    "weekly": {
+      "mon": [
+        "17:00-23:00"
+      ],
+      "tue": [
+        "17:00-23:00"
+      ],
+      "wed": [
+        "11:30-14:00",
+        "17:00-23:00"
+      ],
+      "thu": [
+        "17:00-23:00"
+      ],
+      "fri": [
+        "17:00-01:00"
+      ],
+      "sat": [
+        "11:30-14:00",
+        "17:00-01:00"
+      ],
+      "sun": [
+        "17:00-23:00"
+      ]
+    },
+    "special": [
+      {
+        "dates": [
+          "12-24"
+        ],
+        "slots": [],
+        "label": {
+          "de": "24.12.",
+          "en": "24 Dec"
+        }
+      },
+      {
+        "dates": [
+          "12-25",
+          "12-26"
+        ],
+        "slots": [
+          "11:30-15:00",
+          "17:00-23:00"
+        ],
+        "label": {
+          "de": "25. &amp; 26.12.",
+          "en": "25 &amp; 26 Dec"
+        }
+      }
+    ]
+  },
+  "menu": {
+    "_hinweis": "Kategorien = die schrägen Bildstreifen. layout \"list\": Name + Beschreibung; layout \"priced\": Name + Preis mit Punktlinie. Name als Text (gleich in DE/EN) oder als {\"de\":…,\"en\":…}. image: Dateiname in public/img ohne .webp (Hochformat, ca. 1200 × 2133).",
+    "note": {
+      "de": "Auszug · [aktuelle Karte &amp; Preise zu bestätigen]",
+      "en": "A selection · [current menu &amp; prices to be confirmed]"
+    },
+    "categories": [
+      {
+        "id": "frias",
+        "name": "Tapas frías",
+        "caption": {
+          "de": "Jamón, Manchego, Oliven – kalt, zum Teilen",
+          "en": "Jamón, Manchego, olives – cold, for sharing"
+        },
+        "image": "jamon",
+        "layout": "list",
+        "items": [
+          {
+            "name": "Pan con alioli",
+            "desc": {
+              "de": "Knuspriges Brot, dazu Knoblauchcreme",
+              "en": "Crusty bread with garlic cream"
+            }
+          },
+          {
+            "name": "Aceitunas",
+            "desc": {
+              "de": "Grün und schwarz, salzig, zum Anfang",
+              "en": "Green and black, salty, to start"
+            }
+          },
+          {
+            "name": "Jamón Serrano",
+            "desc": {
+              "de": "Hauchdünn geschnitten, luftgetrocknet",
+              "en": "Sliced wafer-thin, air-dried"
+            }
+          },
+          {
+            "name": "Jamón Ibérico",
+            "desc": {
+              "de": "Nussig, das Fett schmilzt auf der Zunge",
+              "en": "Nutty, the fat melts on the tongue"
+            }
+          },
+          {
+            "name": "Queso Manchego",
+            "desc": {
+              "de": "Schafskäse aus La Mancha, mild und würzig",
+              "en": "Sheep’s cheese from La Mancha, mellow and savoury"
+            }
+          },
+          {
+            "name": "Chorizo &amp; Salchichón ibérico",
+            "desc": {
+              "de": "Paprika, Pfeffer, kräftig",
+              "en": "Paprika, pepper, robust"
+            }
+          },
+          {
+            "name": "Lomo embuchado",
+            "desc": {
+              "de": "Luftgetrocknete Schweinelende, fein gewürzt",
+              "en": "Cured pork loin, delicately spiced"
+            }
+          },
+          {
+            "name": "Boquerones en vinagre",
+            "desc": {
+              "de": "Sardellen in Essig, frisch und säuerlich",
+              "en": "Anchovies in vinegar, fresh and tangy"
+            }
+          },
+          {
+            "name": "Plato mixto",
+            "desc": {
+              "de": "Ein bisschen von allem, von der Tapas-Theke",
+              "en": "A little of everything from the tapas counter"
+            }
+          }
+        ]
+      },
+      {
+        "id": "calientes",
+        "name": "Tapas calientes",
+        "caption": {
+          "de": "Gambas al ajillo, Pimientos, Albóndigas – aus der Pfanne",
+          "en": "Gambas al ajillo, pimientos, albóndigas – from the pan"
+        },
+        "image": "gambas",
+        "layout": "list",
+        "items": [
+          {
+            "name": "Patatas bravas",
+            "desc": {
+              "de": "Knusprige Kartoffeln, scharfe Soße",
+              "en": "Crisp potatoes, fiery sauce"
+            }
+          },
+          {
+            "name": "Patatas con alioli",
+            "desc": {
+              "de": "Kartoffeln mit Knoblauchcreme",
+              "en": "Potatoes with garlic cream"
+            }
+          },
+          {
+            "name": "Albóndigas en tomate",
+            "desc": {
+              "de": "Fleischbällchen, in Tomate geschmort",
+              "en": "Meatballs braised in tomato"
+            }
+          },
+          {
+            "name": "Queso frito con mermelada de tomate",
+            "desc": {
+              "de": "Außen knusprig, innen weich, mit Tomatenmarmelade",
+              "en": "Crisp outside, soft inside, with tomato jam"
+            }
+          },
+          {
+            "name": "Pimientos de Padrón",
+            "desc": {
+              "de": "Gebraten, grobes Salz – manche sind scharf",
+              "en": "Pan-fried, coarse salt – some of them are hot"
+            }
+          },
+          {
+            "name": "Dátiles con bacon",
+            "desc": {
+              "de": "Süß und salzig, im Speckmantel",
+              "en": "Sweet and salty, wrapped in bacon"
+            }
+          },
+          {
+            "name": "Chorizo a la miel",
+            "desc": {
+              "de": "Würzige Chorizo, mit Honig glasiert",
+              "en": "Spicy chorizo glazed with honey"
+            }
+          },
+          {
+            "name": "Champiñones con jamón",
+            "desc": {
+              "de": "Champignons und Schinken aus der Pfanne",
+              "en": "Mushrooms and ham from the pan"
+            }
+          },
+          {
+            "name": "Gambas al ajillo",
+            "desc": {
+              "de": "Knoblauch, Chili, Olivenöl – noch blubbernd serviert",
+              "en": "Garlic, chili, olive oil – served still sizzling"
+            }
+          },
+          {
+            "name": "Gambas a la nata",
+            "desc": {
+              "de": "Garnelen in Sahnesoße",
+              "en": "Prawns in cream sauce"
+            }
+          },
+          {
+            "name": "Pulpo a la gallega",
+            "desc": {
+              "de": "Pulpo nach galicischer Art, Paprika, Olivenöl",
+              "en": "Galician-style octopus, paprika, olive oil"
+            }
+          },
+          {
+            "name": "Calamares fritos",
+            "desc": {
+              "de": "Frittierte Tintenfischringe, Zitrone",
+              "en": "Fried squid rings, lemon"
+            }
+          },
+          {
+            "name": "Chipirones fritos",
+            "desc": {
+              "de": "Kleine Tintenfische, kross frittiert",
+              "en": "Baby squid, fried crisp"
+            }
+          }
+        ]
+      },
+      {
+        "id": "carne",
+        "name": "Carne &amp; Pescado",
+        "caption": {
+          "de": "Solomillo, Rumpsteak, Dorada, Paella",
+          "en": "Solomillo, rump steak, dorada, paella"
+        },
+        "image": "steak",
+        "layout": "list",
+        "items": [
+          {
+            "name": "Solomillo de cerdo",
+            "desc": {
+              "de": "Schweinefilet: Kräuterbutter, Salsa Manchego, Rioja mit Pflaumen oder Senf-Honig",
+              "en": "Pork fillet: herb butter, Manchego sauce, Rioja with plums or mustard-honey"
+            }
+          },
+          {
+            "name": "Rumpsteak",
+            "desc": {
+              "de": "A la plancha, Pil Pil, Pfeffer-Brandy oder Roquefort con gambas",
+              "en": "A la plancha, Pil Pil, pepper-brandy or Roquefort con gambas"
+            }
+          },
+          {
+            "name": "Conejo al ajillo",
+            "desc": {
+              "de": "Kaninchen mit Knoblauch",
+              "en": "Rabbit with garlic"
+            }
+          },
+          {
+            "name": "Chuletas de cordero",
+            "desc": {
+              "de": "Lammkoteletts",
+              "en": "Lamb chops"
+            }
+          },
+          {
+            "name": "Dorada al romero",
+            "desc": {
+              "de": "Dorade mit Rosmarin",
+              "en": "Sea bream with rosemary"
+            }
+          },
+          {
+            "name": "Salmón con espinacas",
+            "desc": {
+              "de": "Lachs auf Spinat",
+              "en": "Salmon on spinach"
+            }
+          },
+          {
+            "name": "Langostinos a la plancha",
+            "desc": {
+              "de": "Riesengarnelen von der heißen Platte",
+              "en": "King prawns from the hot plate"
+            }
+          },
+          {
+            "name": "Paella mixta · de marisco",
+            "desc": {
+              "de": "Auf Vorbestellung, ab 2 Personen [zu bestätigen]",
+              "en": "On pre-order, from 2 people [to be confirmed]"
+            }
+          }
+        ]
+      },
+      {
+        "id": "postres",
+        "name": "Postres",
+        "caption": {
+          "de": "Crema Catalana, Flan, Eis in der Naturschale",
+          "en": "Crema Catalana, flan, ice cream in the fruit shell"
+        },
+        "image": "crema",
+        "layout": "list",
+        "items": [
+          {
+            "name": "Crema Catalana",
+            "desc": {
+              "de": "Kühle Creme unter knackender Karamellkruste",
+              "en": "Cool custard under a crackling caramel crust"
+            }
+          },
+          {
+            "name": "Flan de caramelo",
+            "desc": {
+              "de": "Karamellpudding",
+              "en": "Caramel flan"
+            }
+          },
+          {
+            "name": {
+              "de": "Orangen- &amp; Zitroneneis",
+              "en": "Orange &amp; lemon ice cream"
+            },
+            "desc": {
+              "de": "In der Naturschale serviert",
+              "en": "Served in the fruit shell"
+            }
+          }
+        ]
+      },
+      {
+        "id": "mittag",
+        "name": {
+          "de": "Mittagstisch",
+          "en": "Lunch menu"
+        },
+        "caption": {
+          "de": "Mittwoch &amp; Samstag, 11:30–14:00",
+          "en": "Wednesday &amp; Saturday, 11:30–14:00"
+        },
+        "image": "brett",
+        "layout": "priced",
+        "items": [
+          {
+            "name": {
+              "de": "Thunfischsalat",
+              "en": "Tuna salad"
+            },
+            "price": 12.9
+          },
+          {
+            "name": {
+              "de": "Calamares mit kleinem Salat",
+              "en": "Calamari with a small salad"
+            },
+            "price": 13.9
+          },
+          {
+            "name": {
+              "de": "Nudeln mit Hähnchenbrust in Tomatensoße",
+              "en": "Pasta with chicken breast in tomato sauce"
+            },
+            "price": 12.9
+          },
+          {
+            "name": {
+              "de": "Nudeln mit Schweinefleisch in Champignon-Sahnesauce",
+              "en": "Pasta with pork in mushroom cream sauce"
+            },
+            "price": 12.9
+          },
+          {
+            "name": {
+              "de": "Schweinesteak gegrillt mit Zwiebeln und Kräuterbutter",
+              "en": "Grilled pork steak with onions and herb butter"
+            },
+            "price": 12.9
+          },
+          {
+            "name": {
+              "de": "Schweinesteak in Champignon-Sauce",
+              "en": "Pork steak in mushroom sauce"
+            },
+            "price": 12.9
+          },
+          {
+            "name": {
+              "de": "Hähnchenbrust-Filet gegrillt in Paprikasauce",
+              "en": "Grilled chicken breast fillet in paprika sauce"
+            },
+            "price": 12.9
+          },
+          {
+            "name": {
+              "de": "Nudeln mit Gemüse",
+              "en": "Pasta with vegetables"
+            },
+            "price": 11.9
+          }
+        ],
+        "footnote": {
+          "de": "Mittwoch und Samstag, 11:30–14:00. Zu jedem Gericht Kartoffelecken und ein kleiner Salat (Suppen und Salate ausgeschlossen).",
+          "en": "Wednesday and Saturday, 11:30–14:00. Every dish comes with potato wedges and a small salad (soups and salads excluded)."
+        }
+      }
+    ]
+  },
+  "weekly": {
+    "_hinweis": "Programm »Jede Woche«. Der Mittagstisch-Preis »ab …« wird automatisch aus dem günstigsten Gericht der Kategorie lunchCategory berechnet.",
+    "lunchCategory": "mittag",
+    "prawns": {
+      "day": {
+        "de": "Jeden Mittwoch",
+        "en": "Every Wednesday"
+      },
+      "title": {
+        "de": "All-you-can-eat Garnelen",
+        "en": "All-you-can-eat prawns"
+      },
+      "text": {
+        "de": "Mit Vorspeise, Brot, Patatas und Aioli.",
+        "en": "With a starter, bread, patatas and aioli."
+      },
+      "price": 35.9
+    },
+    "lunch": {
+      "day": {
+        "de": "Mittwoch &amp; Samstag, 11:30–14:00",
+        "en": "Wednesday &amp; Saturday, 11:30–14:00"
+      },
+      "title": {
+        "de": "Mittagstisch",
+        "en": "Lunch menu"
+      },
+      "text": {
+        "de": "Acht Gerichte mit Kartoffelecken und kleinem Salat, ab",
+        "en": "Eight dishes with potato wedges and a small salad, from"
+      }
+    },
+    "candle": {
+      "day": {
+        "de": "Jeden Freitag, ab 19:00 Uhr",
+        "en": "Every Friday, from 19:00"
+      },
+      "title": {
+        "de": "Candle-Light-Dinner",
+        "en": "Candlelight dinner"
+      }
+    }
+  },
+  "rating": {
+    "_hinweis": "Vor dem Start mit den aktuellen Zahlen aus Google Maps ersetzen. Die Zahlen werden je Sprache formatiert (4,8 / 1.057 bzw. 4.8 / 1,057).",
+    "value": 4.8,
+    "count": 1057
+  },
+  "season": {
+    "_hinweis": "Silvester-Angebot: Leiste oben + Block auf der Seite. show: false blendet beides aus; ab dem Datum »until« (Uhrzeit Ahlen) verschwindet es automatisch, auch ohne neuen Build. {price} wird durch den formatierten Preis ersetzt. Die Feiertags-Öffnungszeiten im Block kommen aus hours.special (Einträge mit label).",
+    "show": true,
+    "until": "2027-01-01",
+    "price": 100,
+    "strip": {
+      "de": "Silvester<span class=\"s-mid\">-Tapasmenü</span> 31.12.<span class=\"s-long\"> · 4 Gänge</span> · {price} p. P.<span class=\"s-long\"> inkl. Getränke</span>",
+      "en": "New Year’s Eve<span class=\"s-mid\"> tapas menu</span> 31 Dec<span class=\"s-long\"> · 4 courses</span> · {price}<span class=\"s-mid\"> per person</span><span class=\"s-long\"> incl. drinks</span>"
+    },
+    "title": {
+      "de": "Silvester, 31.12.",
+      "en": "New Year’s Eve, 31 Dec"
+    },
+    "text": {
+      "de": "Vier Gänge Tapas, Getränke inklusive (außer Cocktails), ab 19:00&nbsp;Uhr.",
+      "en": "Four courses of tapas, drinks included (except cocktails), from&nbsp;19:00."
+    },
+    "gift": {
+      "de": "Gutscheine für „einen schönen Abend bei uns“ gibt es direkt im Restaurant. <span class=\"nw\">[zu bestätigen]</span>",
+      "en": "Vouchers for “a lovely evening with us” are available directly at the restaurant. <span class=\"nw\">[to be confirmed]</span>"
+    }
+  }
+}
