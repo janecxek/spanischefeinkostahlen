@@ -36,6 +36,18 @@ def variants():
             print(f"{out.name:24} {w}x{h} {out.stat().st_size // 1024} KB")
 
 
+def tapas_mobile():
+    """Phones show only a 948 px wide strip of tapas-wide (box 4:5, lit-in +14 %, object-position 22 %):
+    serve exactly that crop, like hero / stier / kerzen have their own portrait files."""
+    src = Image.open(IMG / "tapas-wide.webp").convert("RGB")
+    vis = src.width / (1.425 * src.width / src.height)  # visible source width = 948 px
+    x0 = round((src.width - vis) * 0.22)
+    crop = src.crop((x0, 0, x0 + round(vis), src.height))
+    crop.save(IMG / "tapas.webp", "WEBP", quality=82, method=6)
+    crop.resize((600, round(crop.height * 600 / crop.width)), Image.LANCZOS).save(IMG / "tapas-600.webp", "WEBP", quality=80, method=6)
+    print(f"tapas.webp               {crop.width}x{crop.height} (x0={x0}) {(IMG / 'tapas.webp').stat().st_size // 1024} KB")
+
+
 def og_image():
     src = Image.open(IMG / "hero-wide.webp").convert("RGB")
     w, h = 1200, 630
@@ -78,5 +90,6 @@ def icons():
 
 if __name__ == "__main__":
     variants()
+    tapas_mobile()
     og_image()
     icons()

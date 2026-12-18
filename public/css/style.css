@@ -214,7 +214,7 @@ ul,ol{list-style:none}
 
 /* ---------- spielregeln (Terracota) ---------- */
 .rules{background:#9C4A2B;color:#F6EBD8;padding:clamp(110px,13vw,200px) 0 clamp(100px,12vw,180px)}
-.rules-t{font:500 16px/1.4 var(--sans);color:rgba(246,235,216,.8);margin-bottom:clamp(26px,3vw,40px)}
+.rules-t{font:500 16px/1.4 var(--sans);color:rgba(246,235,216,.94);margin-bottom:clamp(26px,3vw,40px)}
 .rules-list li{font:500 clamp(46px,7.4vw,124px)/1.02 var(--serif);letter-spacing:-.018em}
 .rules-list li+li{margin-top:.2em}
 .rules-list li:nth-child(2){padding-left:clamp(0px,8vw,140px)}

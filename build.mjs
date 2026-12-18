@@ -154,7 +154,7 @@ function menuSlices(lang) {
     const [w, h] = webpSize(file), on = i === 0, loc = isLocalized(c.name);
     const vName = loc ? `<span class="sl-v" aria-hidden="true" data-i18n="cat${i}_name">${L(c.name, lang)}</span>` : `<span class="sl-v" aria-hidden="true">${c.name}</span>`;
     return `      <button class="slice${on ? ' is-on' : ''}" role="tab" id="t-${i}" aria-controls="p-${i}" aria-selected="${on}"${on ? '' : ' tabindex="-1"'}>
-        <img src="/img/${c.image}.webp" srcset="${srcset(c.image)}" sizes="(max-width: 760px) 62vw, 720px" alt="" loading="lazy" width="${w}" height="${h}">
+        <img data-src="/img/${c.image}.webp" data-srcset="${srcset(c.image)}" sizes="(max-width: 760px) 62vw, 720px" alt="" width="${w}" height="${h}"><noscript><img src="/img/${c.image}.webp" srcset="${srcset(c.image)}" sizes="(max-width: 760px) 62vw, 720px" alt="" loading="lazy" width="${w}" height="${h}"></noscript>
         ${vName}
         <span class="sl-h">${nameHtml(c.name, lang, `cat${i}_name`)}<i data-i18n="cat${i}_caption">${L(c.caption, lang)}</i></span>
       </button>`;

@@ -186,6 +186,14 @@
   addEventListener('keydown', e => { if (e.key === 'Escape' && menuOpen) { setMenu(false); burger.focus(); } });
   addEventListener('resize', () => { if (menuOpen && innerWidth > 960) setMenu(false); });
 
+  /* ================= menu slice photos: fetched when the menu comes near, not with the first screen ================= */
+  const deferred = $$('img[data-srcset]');
+  const loadImg = img => { img.srcset = img.dataset.srcset; img.src = img.dataset.src; img.removeAttribute('data-srcset'); };
+  if ('IntersectionObserver' in window) {
+    const dio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { loadImg(e.target); dio.unobserve(e.target); } }), { rootMargin: '700px 0px' });
+    deferred.forEach(img => dio.observe(img));
+  } else deferred.forEach(loadImg);
+
   /* ================= line-art drawings: load each mask image only when its section comes near ================= */
   const sketches = $$('.sketch');
   if ('IntersectionObserver' in window) {
@@ -211,6 +219,8 @@
     ],
     'stier': [ { x: .60, y: .15, s: .75, b: 1 }, { x: .19, y: .648, s: .16 } ],
     'tapas-wide': [ { x: .234, y: .53, s: .07 }, { x: .234, y: .585, s: .2 } ],
+    // phones: public/img/tapas.webp is the visible 948 px strip of tapas-wide (x from 319 px), same two candles
+    'tapas': [ { x: .2559, y: .53, s: .1772 }, { x: .2559, y: .585, s: .5063 } ],
     'kerzen-wide': [
       { x: .53, y: .17, s: .3, b: 1 }, { x: .466, y: .178, s: .03 }, { x: .49, y: .117, s: .03 }, { x: .554, y: .109, s: .03 }, { x: .582, y: .18, s: .03 },
       { x: .025, y: .627, s: .045 }, { x: .157, y: .578, s: .03 }, { x: .319, y: .64, s: .045 }, { x: .387, y: .625, s: .04 },
