@@ -86,7 +86,7 @@ async function test(name, fn) {
       assert.ok(m.title.length > 20 && m.desc.length > 50);
       assert.equal(new URL(m.canonical).pathname, url);
       assert.deepEqual(m.alts, ['de /', 'en /en/', 'x-default /']);
-      assert.match(m.og, /\/img\/og-image\.jpg$/);
+      assert.match(m.og, lang === "en" ? /\/img\/og-image-en\.jpg\?v=\w+$/ : /\/img\/og-image\.jpg\?v=\w+$/);
       assert.equal(m.ld['@type'], 'Restaurant');
       assert.equal(m.ld.telephone, '+49 2382 7729007');
       assert.deepEqual(m.ld.address, { '@type': 'PostalAddress', streetAddress: 'Freiheit 2', postalCode: '59227', addressLocality: 'Ahlen', addressCountry: 'DE' });

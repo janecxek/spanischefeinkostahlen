@@ -236,7 +236,7 @@ function baseCtx(lang, page) {
     home_href: PAGES.home[lang],
     canonical: abs(PAGES[page][lang]), url_de: abs(PAGES[page].de), url_en: abs(PAGES[page].en),
     og_locale: lang === 'de' ? 'de_DE' : 'en_GB', og_locale_alt: lang === 'de' ? 'en_GB' : 'de_DE',
-    og_image: abs('/img/og-image.jpg'),
+    og_image: abs(`/img/${lang === 'en' ? 'og-image-en' : 'og-image'}.jpg?v=${hash(readFileSync(join(ROOT, 'public/img', lang === 'en' ? 'og-image-en.jpg' : 'og-image.jpg')))}`),
     robots_meta: IS_PREVIEW ? '<meta name="robots" content="noindex">\n' : '',
     lang_links_short: langLinks(page, lang, false), lang_links_long: langLinks(page, lang, true),
     legal_date_de: legalDate.de, legal_date_en: legalDate.en,

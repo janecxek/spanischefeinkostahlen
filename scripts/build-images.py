@@ -5,7 +5,7 @@ Run from the repo root:  python3 scripts/build-images.py
 The outputs are committed, so the site build itself needs no image tools.
 
 - responsive variants:  img/<name>-<width>.webp  (the original file stays the largest candidate)
-- og-image.jpg:         1200x630 share image cropped from hero-wide.webp
+- og-image*.jpg:        rendered separately by scripts/og-image.cjs (site fonts + hero photo)
 - favicon set:          favicon.ico, favicon-32.png, apple-touch-icon.png, icon-192.png, icon-512.png
                         from img/stier-logo.png on the site background colour
 """
@@ -48,17 +48,6 @@ def tapas_mobile():
     print(f"tapas.webp               {crop.width}x{crop.height} (x0={x0}) {(IMG / 'tapas.webp').stat().st_size // 1024} KB")
 
 
-def og_image():
-    src = Image.open(IMG / "hero-wide.webp").convert("RGB")
-    w, h = 1200, 630
-    scale = w / src.width
-    im = src.resize((w, round(src.height * scale)), Image.LANCZOS)
-    top = round((im.height - h) * 0.42)  # same focus as the hero (object-position 50% 42%)
-    out = IMG / "og-image.jpg"
-    im.crop((0, top, w, top + h)).save(out, "JPEG", quality=84, optimize=True, progressive=True)
-    print(f"{out.name:24} {w}x{h} {out.stat().st_size // 1024} KB")
-
-
 def crisp_logo(size, pad):
     """Bull silhouette upscaled smoothly: bicubic alpha + edge contrast, so large icons stay sharp."""
     logo = Image.open(IMG / "stier-logo.png").convert("RGBA")
@@ -91,5 +80,4 @@ def icons():
 if __name__ == "__main__":
     variants()
     tapas_mobile()
-    og_image()
     icons()
