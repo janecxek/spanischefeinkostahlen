@@ -1,0 +1,290 @@
+{
+ "addr_l": {
+  "de": "Adresse",
+  "en": "Address"
+ },
+ "alt_brett": {
+  "de": "Langes Holzbrett mit vielen kleinen Tapas, Gambas und Rotwein",
+  "en": "Long wooden board with many small tapas, gambas and red wine"
+ },
+ "alt_gambas2": {
+  "de": "Gegrillte Garnelen mit Zitrone, daneben ein Aperitif",
+  "en": "Grilled prawns with lemon, an aperitif beside them"
+ },
+ "alt_hero": {
+  "de": "Kristallleuchter, alte Holztreppe und Kerzen auf den Tischen im alten Geisthövel",
+  "en": "Crystal chandelier, old wooden staircase and candles on the tables in the old Geisthövel"
+ },
+ "alt_hof": {
+  "de": "Voller Innenhof mit Schirmen vor dem Fachwerkhaus",
+  "en": "Courtyard full of guests under umbrellas in front of the half-timbered house"
+ },
+ "alt_kerzen": {
+  "de": "Raum mit Holzbalken, Kristallleuchter und vielen Kerzen",
+  "en": "Room with timber beams, crystal chandelier and many candles"
+ },
+ "alt_kerzen_w": {
+  "de": "Der Raum unter den Balken bei Kerzenlicht, mit Kristallleuchter",
+  "en": "The room beneath the beams by candlelight, with a crystal chandelier"
+ },
+ "alt_salon": {
+  "de": "Vertäfelter Salon mit Kristallleuchter und Flamenco-Gemälde",
+  "en": "Panelled salon with crystal chandelier and a flamenco painting"
+ },
+ "alt_stier": {
+  "de": "Speiseraum mit der schwarzen Stierskulptur vor dem Kamin, Kristallleuchter und Wandlampen",
+  "en": "Dining room with the black bull sculpture in front of the fireplace, crystal chandelier and wall lamps"
+ },
+ "alt_tapas": {
+  "de": "Ein Tisch voller Tapas: Embutidos, Gambas al ajillo, Patatas bravas, Pimientos, Albóndigas, Oliven, Rotwein und eine Kerze",
+  "en": "A table full of tapas: embutidos, gambas al ajillo, patatas bravas, pimientos, albóndigas, olives, red wine and a candle"
+ },
+ "alt_terrasse": {
+  "de": "Aperol Spritz und Tapas auf der Terrasse am Haus",
+  "en": "Aperol spritz and tapas on the terrace at the house"
+ },
+ "back_home": {
+  "de": "Zur Startseite",
+  "en": "Back to the homepage"
+ },
+ "bar_res": {
+  "de": "Reservieren",
+  "en": "Book"
+ },
+ "besuch_t": {
+  "de": "Besuch",
+  "en": "Visit"
+ },
+ "brand_aria": {
+  "de": "Spanische Feinkost – Selección Gourmet",
+  "en": "Spanische Feinkost – Selección Gourmet"
+ },
+ "call": {
+  "de": "Anrufen",
+  "en": "Call"
+ },
+ "call_arrow": {
+  "de": "oder anrufen: 02382 7729007",
+  "en": "or call: 02382 7729007"
+ },
+ "cap_stier": {
+  "de": "Oben: der schwarze Stier im Kaminzimmer",
+  "en": "Above: the black bull in the fireplace room"
+ },
+ "cta": {
+  "de": "Tisch reservieren",
+  "en": "Book a table"
+ },
+ "datenschutz": {
+  "de": "Datenschutz",
+  "en": "Privacy"
+ },
+ "feiern_cta": {
+  "de": "Feier anfragen",
+  "en": "Enquire about a party"
+ },
+ "feiern_note": {
+  "de": "Zum Beispiel die „Noche Española“: Manuel Raqué live, dazu DJ, Drinks und Tapas im Hof.",
+  "en": "For example the “Noche Española”: Manuel Raqué live, plus a DJ, drinks and tapas in the courtyard."
+ },
+ "feiern_t": {
+  "de": "Feiern Sie bei uns.",
+  "en": "Celebrate with us."
+ },
+ "finale_t": {
+  "de": "Heute <em>Abend</em>?",
+  "en": "<em>Tonight</em><span class=\"qm\">?</span>"
+ },
+ "friction": {
+  "de": "oder direkt anrufen:",
+  "en": "or call us directly:"
+ },
+ "haus_p1": {
+  "de": "Ein historisches Fachwerkhaus an der Freiheit in Ahlen. Unter den Balken hängen Kristallleuchter, eine alte Holztreppe führt nach oben, und im Kaminzimmer steht ein schwarzer Stier.",
+  "en": "A historic half-timbered house on the Freiheit in Ahlen. Crystal chandeliers hang beneath the beams, an old wooden staircase leads upstairs, and a black bull stands in the fireplace room."
+ },
+ "haus_p2": {
+  "de": "Seit dem 1. Dezember 2025 ist hier die Spanische Feinkost zu Hause. Gastgeberin ist Anna, mit ihrem Team.",
+  "en": "Since 1 December 2025 this has been the home of Spanische Feinkost. Your host is Anna, with her team."
+ },
+ "haus_t": {
+  "de": "Im alten Geisthövel",
+  "en": "In the old Geisthövel"
+ },
+ "hero_line": {
+  "de": "Tapas · Vino · Cocktails — im alten Geisthövel, Ahlen",
+  "en": "Tapas · Vino · Cocktails — in the old Geisthövel, Ahlen"
+ },
+ "hol1v": {
+  "de": "geschlossen",
+  "en": "closed"
+ },
+ "impressum": {
+  "de": "Impressum",
+  "en": "Legal notice"
+ },
+ "karte_t": {
+  "de": "Die Karte",
+  "en": "The menu"
+ },
+ "lang_aria": {
+  "de": "Sprache wählen",
+  "en": "Choose language"
+ },
+ "legal_nav_aria": {
+  "de": "Rechtliches",
+  "en": "Legal"
+ },
+ "menu_aria": {
+  "de": "Menü",
+  "en": "Menu"
+ },
+ "menu_close": {
+  "de": "Menü schließen",
+  "en": "Close menu"
+ },
+ "menu_open": {
+  "de": "Menü öffnen",
+  "en": "Open menu"
+ },
+ "meta_desc": {
+  "de": "Tapas, Jamón Ibérico und spanische Weine im historischen Fachwerkhaus im alten Geisthövel, Freiheit 2, 59227 Ahlen. Tisch reservieren: 02382 7729007.",
+  "en": "Tapas, Jamón Ibérico and Spanish wines in the historic half-timbered house in the old Geisthövel, Freiheit 2, 59227 Ahlen. Book a table: +49 2382 7729007."
+ },
+ "meta_title": {
+  "de": "Spanische Feinkost · Selección Gourmet – Tapas im alten Geisthövel, Ahlen",
+  "en": "Spanische Feinkost · Selección Gourmet – Tapas in the old Geisthövel, Ahlen"
+ },
+ "mobile_l": {
+  "de": "(mobil)",
+  "en": "(mobile)"
+ },
+ "nav_aria": {
+  "de": "Hauptnavigation",
+  "en": "Main navigation"
+ },
+ "nav_besuch": {
+  "de": "Besuch",
+  "en": "Visit"
+ },
+ "nav_feiern": {
+  "de": "Feiern",
+  "en": "Celebrations"
+ },
+ "nav_haus": {
+  "de": "Das Haus",
+  "en": "The House"
+ },
+ "nav_karte": {
+  "de": "Karte",
+  "en": "Menu"
+ },
+ "nav_programm": {
+  "de": "Programm",
+  "en": "Weekly"
+ },
+ "o1": {
+  "de": "Geburtstage",
+  "en": "Birthdays"
+ },
+ "o2": {
+  "de": "Hochzeiten",
+  "en": "Weddings"
+ },
+ "o3": {
+  "de": "Weihnachts- &amp; Firmenfeiern",
+  "en": "Christmas &amp; company parties"
+ },
+ "o4": {
+  "de": "Spanische Nächte mit Live-Musik im Innenhof",
+  "en": "Spanish nights with live music in the courtyard"
+ },
+ "og_image_alt": {
+  "de": "Kristallleuchter und alte Holztreppe im Restaurant Spanische Feinkost im alten Geisthövel, Ahlen",
+  "en": "Crystal chandelier and old wooden staircase in the Spanische Feinkost restaurant in the old Geisthövel, Ahlen"
+ },
+ "pp": {
+  "de": "pro Person",
+  "en": "per person"
+ },
+ "proof": {
+  "de": "{value} ★ bei Google · {count} Bewertungen",
+  "en": "{value} ★ on Google · {count} reviews"
+ },
+ "proof_link": {
+  "de": "alle lesen",
+  "en": "read them all"
+ },
+ "q1": {
+  "de": "„Warum waren wir nicht viel früher mal hier? Ein uriges Ambiente, wirklich leckere Tapas in vielerlei Auswahl … Anna hat ihr Lokal fest im Griff und hebt das Serviceniveau auf eine ganz besondere Stufe.“",
+  "en": "“Why didn’t we come here much sooner? A rustic atmosphere, really delicious tapas in a wide selection … Anna has her place firmly under control and lifts the service to a very special level.”<span class=\"tr\">(übersetzt / translated)</span>"
+ },
+ "q2": {
+  "de": "„Als Vorspeise hatten wir eine Auswahl an kalten Tapas, die alle frisch, sehr lecker und liebevoll angerichtet waren.“",
+  "en": "“As a starter we had a selection of cold tapas, all fresh, very tasty and lovingly presented.”<span class=\"tr\">(übersetzt / translated)</span>"
+ },
+ "q3": {
+  "de": "„Ein echtes Juwel hier in der ganzen Region! … die Tapas sind sehr groß.“",
+  "en": "“A real gem in the whole region! … the tapas are very large.”<span class=\"tr\">(übersetzt / translated)</span>"
+ },
+ "q3_src": {
+  "de": "Google-Bewertung",
+  "en": "Google review"
+ },
+ "r1": {
+  "de": "Alles kommt in die Mitte.",
+  "en": "Everything goes in the middle."
+ },
+ "r2": {
+  "de": "Bestellt für den Tisch, nicht für euch.",
+  "en": "Order for the table, not for yourself."
+ },
+ "res_l": {
+  "de": "Reservierung",
+  "en": "Reservations"
+ },
+ "route": {
+  "de": "Route",
+  "en": "Directions"
+ },
+ "route_btn": {
+  "de": "Route planen",
+  "en": "Get directions"
+ },
+ "rules_t": {
+  "de": "Spielregeln des Hauses",
+  "en": "House rules"
+ },
+ "season_cta": {
+  "de": "Jetzt reservieren",
+  "en": "Book now"
+ },
+ "skip": {
+  "de": "Zum Inhalt springen",
+  "en": "Skip to content"
+ },
+ "strip_close": {
+  "de": "Hinweis schließen",
+  "en": "Close notice"
+ },
+ "strip_link": {
+  "de": "→ reservieren",
+  "en": "→ book"
+ },
+ "tabs_aria": {
+  "de": "Kategorien der Karte",
+  "en": "Menu categories"
+ },
+ "wa_table": {
+  "de": "oder per WhatsApp anfragen",
+  "en": "or ask via WhatsApp"
+ },
+ "wk2_link": {
+  "de": "Zur Mittagskarte",
+  "en": "See the lunch menu"
+ },
+ "woche_t": {
+  "de": "Jede Woche",
+  "en": "Every week"
+ }
+}

@@ -1,0 +1,14 @@
+<!-- ============ SILVESTER & FEIERTAGE (Noche; seasonal, content/site.json → season) ============ -->
+<section class="season" id="silvester" aria-labelledby="season-t">
+  <div class="wrap season-grid">
+    <div class="season-img lit" data-lights="salon"><div class="lit-in"><img src="/img/salon.webp" srcset="{{srcset:salon}}" sizes="(max-width: 960px) 100vw, 42vw" alt="{{@alt_salon}}" data-i18n-attr="alt:alt_salon" loading="lazy" width="1200" height="2130"></div></div>
+    <div class="season-text">
+      <h2 class="h2 rv" id="season-t" data-i18n="season_title">{{season_title}}</h2>
+      <p class="season-spec" data-i18n="season_text">{{season_text}}</p>
+      <p class="season-price"><b data-price="{{season_price_raw}}">{{season_price}}</b> <span data-i18n="pp">{{pp}}</span></p>
+      <a class="btn" href="{{tel}}"><span data-i18n="season_cta">{{season_cta}}</span><i class="arr" aria-hidden="true">→</i></a>
+{{season_holidays}}
+      <p class="gift" data-i18n="season_gift">{{season_gift}}</p>
+    </div>
+  </div>
+</section>
